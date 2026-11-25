@@ -4,7 +4,7 @@
 
 > I make architecture for growing systems in the messy terrain: constraints become interfaces, and teams can sustain them reliably through change, while engineering stays grounded in judgment, care, and human legibility.
 
-I’m Chief Architect at Product.ai and a longtime engineer who still likes being close to the code. Over the past 15 years, I’ve worked across platform architecture, infrastructure, data systems, large migrations, and AI-powered products—usually where the problem is ambiguous, foundational, and has to survive contact with production.
+I’m Chief Architect at Axioms.ai, the company behind Product.ai and SimplyCodes, and a longtime engineer who still likes being close to the code. Over the past 15 years, I’ve worked across platform architecture, infrastructure, data systems, large migrations, and AI-powered products—usually where the problem is ambiguous, foundational, and has to survive contact with production.
 
 I’m especially interested in:
 
